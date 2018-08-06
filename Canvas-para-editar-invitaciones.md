@@ -15,3 +15,6 @@ Especificaciones:
 -	Cuando graba la versión final, debe generarse una imagen apta para impresión, otra de menor resolución para web y además grabar todos los atributos en en una tabla para que pueda volver a editarse.
 -	Cada vez que se edita y graba, el nombre de la foto cambia y se va guardando la última versión.
 -	El usuario debe poder cambiar: Tipografía, tamaño, interlineado, alineación, espaciado, formato (negrita, italica, subrayado).
+
+![](https://tienda.seimi.com.ar/24-large_default/invitacion-de-casamiento-modelo-vintage.jpg)
+![](https://tienda.seimi.com.ar/66-large_default/invitacion-de-casamiento-modelo-dots.jpg)
